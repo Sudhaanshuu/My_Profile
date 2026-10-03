@@ -4,7 +4,7 @@ Welcome to my portfolio repository! This repository contains the source code and
 <br>link- [Sudhanshu](https://sudhanshu-profile.netlify.app/)
 
 
-## Table of Contents
+## Table of Content
 
 - [Introduction](#introduction)
 - [Features](#features)

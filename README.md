@@ -18,7 +18,7 @@ Welcome to my portfolio repository! This repository contains the source code and
 - [Contributing](#contributing)
 - [License](#license)
 
-## Introduction
+## Introduction.
 
 This portfolio website is designed to showcase my professional journey, achievements, and skills. It includes detailed descriptions of my projects, a collection of my certificates, an overview of my skills, and information about my education and minor projects.
 
